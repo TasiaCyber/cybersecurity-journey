@@ -1,6 +1,8 @@
 # 🔐 TasiaCyber | Cybersecurity Journey
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge](https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Learning-In%20Progress-blue?style=for-the-badge](https://img.shields.io/badge/Learning-In%20Progress-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Portfolio-2026-purple?style=for-the-badge](https://img.shields.io/badge/Portfolio-2026-purple?style=for-the-badge)" /> \</p>
+![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-red?style=for-the-badge)
+![Learning](https://img.shields.io/badge/Learning-In_Progress-blue?style=for-the-badge)
+![Portfolio](https://img.shields.io/badge/Portfolio-2026-purple?style=for-the-badge)
 
 ## 👋 About Me
 
@@ -21,13 +23,13 @@ This repository is where I keep track of my learning, discoveries, exercises, an
 
 ## 🧠 Skills & Technologies
 
-| Area                  | Status     |
-| --------------------- | ---------- |
-| Networking            | Learning   |
-| Linux                 | Learning   |
-| Web Security          | Exploring  |
-| Python                | Developing |
-| Security Fundamentals | Learning   |
+| Area | Status |
+|---|---|
+| Networking | Learning |
+| Linux | Learning |
+| Web Security | Exploring |
+| Python | Developing |
+| Security Fundamentals | Learning |
 
 ## 📚 Learning Progress
 
@@ -49,6 +51,4 @@ Every new concept is an opportunity to become better.
 
 ---
 
-\<p align="center">
-&#x20; \<i>Documenting the journey, one skill at a time.\</i>
-\</p>
+*Documenting the journey, one skill at a time.*
